@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">womensaftey1</string>
+    <string name="navigation_drawer_open">Open Navigation</string>
+    <string name="navigation_drawer_close">Close Navigation</string>
+    <string name="profile">Profile</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="phone">Phone</string>
+    <string name="emergency_contact">Emergency Contact</string>
+    <string name="save">Save</string>
+    <string name="settings">Settings</string>
+    <string name="notifications">Notifications</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="enable_sound">Enable Sound</string>
+    <string name="enable_vibration">Enable Vibration</string>
+    <string name="location_settings">Location Settings</string>
+    <string name="enable_location">Enable Location</string>
+    <string name="enable_background_location">Enable Background Location</string>
+    <string name="emergency_settings">Emergency Settings</string>
+    <string name="enable_auto_sos">Enable Auto SOS</string>
+    <string name="share_location_with_contacts">Share Location with Contacts</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="safety_features">Safety Features</string>
+    <string name="enable_safe_zone">Enable Safe Zone</string>
+    <string name="enable_location_tracking">Enable Location Tracking</string>
+    <string name="enable_voice_monitoring">Enable Voice Monitoring</string>
+    <string name="update_settings">Update Settings</string>
+    <string name="default_web_client_id">171293314670-lfcp93kr1kdibjfigdqftlgu7d9o6nh6.apps.googleusercontent.com</string>
+</resources>
